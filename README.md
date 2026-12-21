@@ -15,6 +15,3 @@ Starting from a real dataset (`coffee.csv`), Generation 1 is synthesized from th
 
 ---
 
-## How to Run (Google Colab)
-```bash
-pip -q install sdv matplotlib
